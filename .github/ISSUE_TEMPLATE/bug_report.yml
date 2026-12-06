@@ -1,0 +1,63 @@
+name: Bug Report / 问题反馈
+description: 反馈报销管理在记账、凭证 OCR、报表导出、WebDAV 备份或应用锁中遇到的问题
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交问题反馈！如需附带截图、导出样例或日志，**请务必先脱敏真实发票、个人隐私及 WebDAV 凭据**。
+  - type: input
+    id: app_version
+    attributes:
+      label: 应用版本
+      description: 例如 v1.2.0
+      placeholder: v1.2.0
+    validations:
+      required: true
+  - type: input
+    id: device_env
+    attributes:
+      label: Android 版本与设备型号
+      placeholder: 例如 Android 15 / Pixel 9
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及功能模块
+      options:
+        - 行程 / 费用记录
+        - 凭证拍照 / 附件管理
+        - 凭证 OCR / 数电发票识别
+        - PDF 报销单导出
+        - Excel + 凭证 ZIP 导出
+        - WebDAV 备份 / 恢复
+        - 应用锁 / 生物识别
+        - 界面 / 深色模式
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述遇到的异常现象与预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      value: |
+        1. 打开页面「...」
+        2. 执行操作「...」
+        3. 观察到...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息 / 脱敏截图（可选）
+      description: 如有报错提示或脱敏截图可粘贴在此

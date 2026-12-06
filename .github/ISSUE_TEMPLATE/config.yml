@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私密反馈
+    url: https://github.com/ion-lgb/baoxiaoguanli/blob/main/SECURITY.md
+    about: 如发现安全隐患，请查阅安全策略并通过私密渠道联系维护者，切勿提交公开 Issue。
